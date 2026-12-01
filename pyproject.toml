@@ -1,0 +1,22 @@
+[project]
+name = "m90-studio"
+version = "1.0.0"
+description = "Unofficial Windows tray app for Edifier M90 speakers: volume overlay, EQ and speaker settings over Bluetooth LE"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = [
+    "bleak~=3.1.0",
+    "PySide6-Essentials~=6.12.1",
+    "pycaw==20260927",
+    "comtypes~=1.5.0",
+]
+classifiers = [
+    "Operating System :: Microsoft :: Windows :: Windows 10",
+    "Operating System :: Microsoft :: Windows :: Windows 11",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Sound/Audio",
+]
+
+[project.urls]
+Homepage = "https://github.com/AlparslanSemiz/m90-studio"
